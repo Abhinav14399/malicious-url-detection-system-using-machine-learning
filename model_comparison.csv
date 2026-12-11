@@ -1,0 +1,6 @@
+Model,Accuracy,Precision,Recall,F1-Score,ROC-AUC,Train Time (s),Selection Score
+XGBoost,0.9613,0.9601,0.9218,0.9405,0.9906,6.74,0.9656
+Random Forest,0.9576,0.9564,0.9139,0.9347,0.9901,38.29,0.9624
+Decision Tree,0.9494,0.9369,0.9089,0.9227,0.9723,3.98,0.9475
+Logistic Regression,0.8676,0.9081,0.6693,0.7706,0.9171,3.29,0.8438
+Support Vector Machine (SVM),0.8602,0.8955,0.6558,0.7571,0.9107,26.88,0.8339

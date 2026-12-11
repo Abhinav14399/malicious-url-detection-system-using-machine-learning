@@ -1,0 +1,23 @@
+Feature,Feature Label,Importance
+path_length,Path Length,0.18047
+num_dots,Number of Dots (.),0.166884
+num_slashes,Number of Slashes (/),0.151076
+num_special_chars,Number of Special Characters,0.083824
+domain_length,Domain Length,0.053143
+url_length,URL Length,0.045244
+num_subdomains,Number of Subdomains,0.044879
+num_query_params,Number of Query Parameters,0.041665
+digit_ratio,Digit-to-Length Ratio,0.036736
+url_entropy,URL Shannon Entropy,0.033235
+num_digits,Number of Digits,0.029413
+has_https,Presence of HTTPS,0.02878
+query_length,Query String Length,0.028379
+num_hyphens,Number of Hyphens (-),0.021033
+suspicious_keyword_count,Suspicious Keywords Count,0.020029
+has_ip_address,Presence of IP Address,0.01206
+domain_digits,Digits in Domain,0.01126
+has_encoded_chars,Encoded Characters (%xx),0.004982
+has_suspicious_tld,Suspicious TLD,0.004905
+has_suspicious_port,Suspicious Port,0.00169
+has_at_symbol,Presence of @ Symbol,0.000204
+has_url_shortener,URL Shortening Service,0.00011
